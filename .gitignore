@@ -1,0 +1,12 @@
+__pycache__/
+.pytest_cache/
+*.pyc
+.agents/
+.codex/
+.env
+.env.*
+!.env.example
+option_monitor_state.json
+option_monitor_state.json.tmp
+option_alerts.csv
+option_oi_history.pkl
